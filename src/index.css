@@ -1,0 +1,242 @@
+:root {
+  --bg-color: #ffffff;
+  --text-heading: #111111;
+  --text-body: #444444;
+  --accent-color: #2563EB;
+  --border-color: #E5E7EB;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-body);
+  background-color: var(--bg-color);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-heading);
+  margin-top: 0;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  color: var(--text-heading);
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+input[type="text"],
+input[type="url"],
+input[type="datetime-local"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--text-heading);
+  background: white;
+  margin-bottom: 16px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+.helper-text {
+  font-size: 13px;
+  color: var(--text-body);
+  margin-top: -8px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+button {
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+}
+
+.button-secondary {
+  background-color: white;
+  color: var(--text-heading);
+  border: 1px solid var(--border-color);
+  padding: 12px 24px;
+}
+
+.card {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: white;
+}
+
+.view-container {
+  margin: 0 auto;
+  padding: 32px 16px;
+  transition: opacity 0.2s;
+}
+
+.view-container.max-560 {
+  max-width: 560px;
+}
+
+.view-container.max-760 {
+  max-width: 760px;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.nav-link {
+  color: var(--text-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: var(--text-heading);
+}
+
+.toggle-group {
+  display: flex;
+  margin-bottom: 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toggle-btn {
+  flex: 1;
+  background: white;
+  border: none;
+  padding: 8px 16px;
+  font-weight: 400;
+  color: var(--text-body);
+  border-radius: 0;
+}
+
+.toggle-btn.active {
+  background: var(--accent-color);
+  color: white;
+  font-weight: 500;
+}
+
+.message-error {
+  color: #DC2626; /* A standard red since rules only specified "red inline message" but strictly limited accent. I'll use a functional red for error */
+  margin-top: 8px;
+}
+
+.message-success {
+  color: var(--text-heading);
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--text-body);
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mb-8 { margin-bottom: 8px; }
+.mb-16 { margin-bottom: 16px; }
+.mb-24 { margin-bottom: 24px; }
+.mb-32 { margin-bottom: 32px; }
+.mt-16 { margin-top: 16px; }
+
+.char-count {
+  font-size: 13px;
+  color: var(--text-body);
+}
+
+.char-count.over-limit {
+  color: #DC2626;
+}
+
+.draft-body {
+  margin-bottom: 16px;
+}
+
+.draft-body.truncated {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: var(--text-body);
+  text-decoration: underline;
+  padding: 0;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.link-button:hover {
+  color: var(--text-heading);
+}
